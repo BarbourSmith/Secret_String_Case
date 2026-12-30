@@ -17674,7 +17674,7 @@
                 },
                 {
                   "name": "Item Name",
-                  "ioValue": "Battery Divider",
+                  "ioValue": "New Item",
                   "currentEquation": "Battery Divider"
                 },
                 {
@@ -19586,8 +19586,8 @@
         },
         {
           "atomType": "PickParts",
-          "x": 0.2685,
-          "y": 0.3719,
+          "x": 0.2315,
+          "y": 0.2555,
           "uniqueID": "id-6759",
           "name": "Pick PETG",
           "ioValues": [
@@ -19601,8 +19601,8 @@
         },
         {
           "atomType": "Export",
-          "x": 0.45,
-          "y": 0.2,
+          "x": 0.4967,
+          "y": 0.4786,
           "uniqueID": "id-6762",
           "ioValues": [
             {
