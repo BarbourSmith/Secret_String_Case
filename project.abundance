@@ -12498,11 +12498,11 @@
           "ioValues": [
             {
               "name": "x length",
-              "ioValue": 52
+              "ioValue": 49
             },
             {
               "name": "y length",
-              "ioValue": 20
+              "ioValue": 22
             }
           ]
         },
@@ -14317,7 +14317,7 @@
                     },
                     {
                       "name": "y length",
-                      "ioValue": 21
+                      "ioValue": 23
                     }
                   ]
                 },
@@ -14450,7 +14450,7 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": -1.5
+                      "ioValue": -1.9
                     },
                     {
                       "name": "zDist",
@@ -17543,7 +17543,7 @@
                 },
                 {
                   "name": "y length",
-                  "ioValue": 20.4
+                  "ioValue": 22.4
                 }
               ]
             },
@@ -17635,7 +17635,7 @@
                 },
                 {
                   "name": "yDist",
-                  "ioValue": -1.5
+                  "ioValue": -1.9
                 },
                 {
                   "name": "zDist",
@@ -17674,7 +17674,7 @@
                 },
                 {
                   "name": "Item Name",
-                  "ioValue": "New Item",
+                  "ioValue": "Battery Divider",
                   "currentEquation": "Battery Divider"
                 },
                 {
@@ -19100,11 +19100,11 @@
             },
             {
               "name": "xDist",
-              "ioValue": 0
+              "ioValue": -1.5
             },
             {
               "name": "yDist",
-              "ioValue": -1.5
+              "ioValue": -1.9
             },
             {
               "name": "zDist",
