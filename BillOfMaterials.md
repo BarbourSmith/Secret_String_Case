@@ -2,3 +2,5 @@
 # Bill Of Materials 
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
+|Waveshare ESP32-C6-Touch-LCD-1.28 development board|1|$0.00||
+|Total: |1|$0.00| |
