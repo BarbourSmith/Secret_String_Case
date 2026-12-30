@@ -12581,7 +12581,7 @@
         {
           "atomType": "Output",
           "x": 0.98,
-          "y": 0.449,
+          "y": 0.3584,
           "uniqueID": "id-4115",
           "ioValues": [
             {
@@ -12629,7 +12629,7 @@
         {
           "atomType": "Equation",
           "x": 0.1594,
-          "y": 0.1843,
+          "y": 0.2239,
           "uniqueID": "id-4133",
           "name": "display + pcb",
           "ioValues": [
@@ -12647,7 +12647,7 @@
         {
           "atomType": "Equation",
           "x": 0.2766,
-          "y": 0.3437,
+          "y": 0.4083,
           "uniqueID": "id-4139",
           "name": "board + 4.25 + wires",
           "ioValues": [
@@ -12665,7 +12665,7 @@
         {
           "atomType": "Equation",
           "x": 0.3938,
-          "y": 0.4183,
+          "y": 0.6793,
           "uniqueID": "id-4145",
           "name": "divider + 1.4 + battery",
           "ioValues": [
@@ -12683,7 +12683,7 @@
         {
           "atomType": "Molecule",
           "x": 0.5111,
-          "y": 0.5316,
+          "y": 0.6246,
           "uniqueID": "id-4151",
           "name": "Screw Holes",
           "ioValues": [
@@ -13703,7 +13703,7 @@
         {
           "atomType": "Molecule",
           "x": 0.6283,
-          "y": 0.2929,
+          "y": 0.4355,
           "uniqueID": "id-4338",
           "name": "Body",
           "ioValues": [
@@ -16335,7 +16335,7 @@
         {
           "atomType": "Molecule",
           "x": 0.6283,
-          "y": 0.4929,
+          "y": 0.5664,
           "uniqueID": "id-6097",
           "name": "Back Cover",
           "ioValues": [
@@ -18519,7 +18519,7 @@
         {
           "atomType": "Molecule",
           "x": 0.3938,
-          "y": 0.5488,
+          "y": 0.4793,
           "uniqueID": "id-6470",
           "name": "Battery Divider",
           "ioValues": [
@@ -18781,7 +18781,7 @@
         {
           "atomType": "Molecule",
           "x": 0.5111,
-          "y": 0.7213,
+          "y": 0.7679,
           "uniqueID": "id-6518",
           "name": "Cover Screws",
           "ioValues": [
@@ -19860,7 +19860,7 @@
         {
           "atomType": "Equation",
           "x": 0.3938,
-          "y": 0.6793,
+          "y": 0.8793,
           "uniqueID": "id-6718",
           "name": "divider + 1",
           "ioValues": [
@@ -19898,7 +19898,7 @@
         {
           "atomType": "Assembly",
           "x": 0.7455,
-          "y": 0.449,
+          "y": 0.4901,
           "uniqueID": "id-6729",
           "ioValues": [
             {
@@ -19934,7 +19934,7 @@
         {
           "atomType": "Rotate",
           "x": 0.8628,
-          "y": 0.449,
+          "y": 0.3584,
           "uniqueID": "id-6738",
           "ioValues": [
             {
@@ -19954,6 +19954,218 @@
               "ioValue": 0
             }
           ]
+        },
+        {
+          "atomType": "Molecule",
+          "x": 0.7455,
+          "y": 0.2901,
+          "uniqueID": "id-6769",
+          "name": "Print Files",
+          "ioValues": [
+            {
+              "name": "Case Body",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Back Cover",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Battery Divider",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-6771",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0187,
+              "y": 0.1136,
+              "uniqueID": "id-6773",
+              "name": "Case Body",
+              "type": "geometry",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0187,
+              "y": 0.1818,
+              "uniqueID": "id-6776",
+              "name": "Back Cover",
+              "type": "geometry",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0187,
+              "y": 0.25,
+              "uniqueID": "id-6779",
+              "name": "Battery Divider",
+              "type": "geometry",
+              "options": []
+            },
+            {
+              "atomType": "Rotate",
+              "x": 0.1501,
+              "y": 0.5222,
+              "uniqueID": "id-6782",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "x-axis degrees",
+                  "ioValue": 180
+                },
+                {
+                  "name": "y-axis degrees",
+                  "ioValue": 0
+                },
+                {
+                  "name": "z-axis degrees",
+                  "ioValue": 0
+                }
+              ]
+            },
+            {
+              "atomType": "Export",
+              "x": 0.1501,
+              "y": 0.3222,
+              "uniqueID": "id-6788",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "File Type",
+                  "ioValue": "STL",
+                  "currentEquation": "STL"
+                },
+                {
+                  "name": "Resolution (dpi)",
+                  "ioValue": 96
+                },
+                {
+                  "name": "STL Tolerance",
+                  "ioValue": 0.05
+                },
+                {
+                  "name": "Part Name",
+                  "ioValue": "Case Body",
+                  "currentEquation": "Case Body"
+                }
+              ],
+              "type": "STL",
+              "resolution": 96,
+              "importIndex": 0,
+              "partName": "Case Body"
+            },
+            {
+              "atomType": "Export",
+              "x": 0.565,
+              "y": 0.5222,
+              "uniqueID": "id-6795",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "File Type",
+                  "ioValue": "STL",
+                  "currentEquation": "STL"
+                },
+                {
+                  "name": "Resolution (dpi)",
+                  "ioValue": 96
+                },
+                {
+                  "name": "STL Tolerance",
+                  "ioValue": 0.05
+                },
+                {
+                  "name": "Part Name",
+                  "ioValue": "Back Cover",
+                  "currentEquation": "Back Cover"
+                }
+              ],
+              "type": "STL",
+              "resolution": 96,
+              "importIndex": 0,
+              "partName": "Back Cover"
+            },
+            {
+              "atomType": "Export",
+              "x": 0.1501,
+              "y": 0.7222,
+              "uniqueID": "id-6802",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "File Type",
+                  "ioValue": "STL",
+                  "currentEquation": "STL"
+                },
+                {
+                  "name": "Resolution (dpi)",
+                  "ioValue": 96
+                },
+                {
+                  "name": "STL Tolerance",
+                  "ioValue": 0.05
+                },
+                {
+                  "name": "Part Name",
+                  "ioValue": "Divider",
+                  "currentEquation": "Divider"
+                }
+              ],
+              "type": "STL",
+              "resolution": 96,
+              "importIndex": 0,
+              "partName": "Divider"
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-6773",
+              "ap2ID": "id-6788"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-6776",
+              "ap2ID": "id-6782"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-6779",
+              "ap2ID": "id-6802"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-6782",
+              "ap2ID": "id-6795"
+            }
+          ],
+          "fileTypeVersion": 1.1
         }
       ],
       "allConnectors": [
@@ -20048,14 +20260,29 @@
           "ap2ID": "id-6729"
         },
         {
+          "ap2Name": "Case Body",
+          "ap1ID": "id-4338",
+          "ap2ID": "id-6769"
+        },
+        {
           "ap2Name": "Shape4",
           "ap1ID": "id-6097",
           "ap2ID": "id-6729"
         },
         {
+          "ap2Name": "Back Cover",
+          "ap1ID": "id-6097",
+          "ap2ID": "id-6769"
+        },
+        {
           "ap2Name": "Shape2",
           "ap1ID": "id-6470",
           "ap2ID": "id-6729"
+        },
+        {
+          "ap2Name": "Battery Divider",
+          "ap1ID": "id-6470",
+          "ap2ID": "id-6769"
         },
         {
           "ap2Name": "Shape5",
@@ -20158,7 +20385,10 @@
             }
           ],
           "madeBy": "Print",
-          "material": "PETG"
+          "material": "PETG",
+          "skipped": [
+            "Battery Divider"
+          ]
         },
         {
           "atomType": "Export",
