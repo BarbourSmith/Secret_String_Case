@@ -19579,15 +19579,15 @@
       "allAtoms": [
         {
           "atomType": "FinishedDesign",
-          "x": 0.08,
-          "y": 0.5,
+          "x": 0.0774,
+          "y": 0.2102,
           "uniqueID": "id-6756",
           "name": "Finished Design"
         },
         {
           "atomType": "PickParts",
-          "x": 0.2566,
-          "y": 0.207,
+          "x": 0.2685,
+          "y": 0.3719,
           "uniqueID": "id-6759",
           "name": "Pick PETG",
           "ioValues": [
@@ -19597,11 +19597,7 @@
             }
           ],
           "madeBy": "Print",
-          "material": "PETG",
-          "skipped": [
-            "Battery Divider",
-            "Back Cover"
-          ]
+          "material": "PETG"
         },
         {
           "atomType": "Export",
