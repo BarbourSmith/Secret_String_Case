@@ -20387,7 +20387,8 @@
           "madeBy": "Print",
           "material": "PETG",
           "skipped": [
-            "Battery Divider"
+            "Battery Divider",
+            "Back Cover"
           ]
         },
         {
