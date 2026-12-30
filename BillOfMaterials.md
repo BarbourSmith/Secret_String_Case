@@ -3,4 +3,13 @@
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
 |Waveshare ESP32-C6-Touch-LCD-1.28 development board|1|$0.00||
-|Total: |1|$0.00| |
+|Battery|1|$0.00||
+|M2 x 8 mm countersunk self-tapping screw for plastic|4|$0.00||
+|Total: |6|$0.00| |
+
+## Print in PETG
+|Part|Number Needed|
+|----|----------|
+|Case Body|1|
+|Battery Divider|1|
+|Back Cover|1|
