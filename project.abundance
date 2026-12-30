@@ -12550,8 +12550,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.36,
-      "y": 0.6,
+      "x": 0.3598,
+      "y": 0.5853,
       "uniqueID": "id-4113",
       "name": "Case",
       "ioValues": [
@@ -12581,7 +12581,7 @@
         {
           "atomType": "Output",
           "x": 0.98,
-          "y": 0.2715,
+          "y": 0.2121,
           "uniqueID": "id-4115",
           "ioValues": [
             {
@@ -12629,7 +12629,7 @@
         {
           "atomType": "Equation",
           "x": 0.1594,
-          "y": 0.2202,
+          "y": 0.2497,
           "uniqueID": "id-4133",
           "name": "display + pcb",
           "ioValues": [
@@ -12647,7 +12647,7 @@
         {
           "atomType": "Equation",
           "x": 0.2766,
-          "y": 0.3972,
+          "y": 0.4243,
           "uniqueID": "id-4139",
           "name": "board + 4.25 + wires",
           "ioValues": [
@@ -12665,7 +12665,7 @@
         {
           "atomType": "Equation",
           "x": 0.3938,
-          "y": 0.6631,
+          "y": 0.6781,
           "uniqueID": "id-4145",
           "name": "divider + 1.4 + battery",
           "ioValues": [
@@ -12682,8 +12682,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.6283,
-          "y": 0.3768,
+          "x": 0.6296,
+          "y": 0.3492,
           "uniqueID": "id-4338",
           "name": "Body",
           "ioValues": [
@@ -15314,8 +15314,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.6283,
-          "y": 0.5351,
+          "x": 0.6323,
+          "y": 0.5141,
           "uniqueID": "id-6097",
           "name": "Back Cover",
           "ioValues": [
@@ -17499,7 +17499,7 @@
         {
           "atomType": "Molecule",
           "x": 0.3938,
-          "y": 0.4631,
+          "y": 0.4781,
           "uniqueID": "id-6470",
           "name": "Battery Divider",
           "ioValues": [
@@ -17761,7 +17761,7 @@
         {
           "atomType": "Molecule",
           "x": 0.5111,
-          "y": 0.672,
+          "y": 0.6847,
           "uniqueID": "id-6518",
           "name": "Cover Screws",
           "ioValues": [
@@ -19077,7 +19077,7 @@
         {
           "atomType": "Equation",
           "x": 0.3938,
-          "y": 0.8631,
+          "y": 0.8781,
           "uniqueID": "id-6718",
           "name": "divider + 1",
           "ioValues": [
@@ -19091,7 +19091,7 @@
         {
           "atomType": "Move",
           "x": 0.5111,
-          "y": 0.872,
+          "y": 0.8847,
           "uniqueID": "id-6723",
           "ioValues": [
             {
@@ -19115,7 +19115,7 @@
         {
           "atomType": "Assembly",
           "x": 0.7455,
-          "y": 0.4238,
+          "y": 0.3927,
           "uniqueID": "id-6729",
           "ioValues": [
             {
@@ -19151,7 +19151,7 @@
         {
           "atomType": "Rotate",
           "x": 0.8628,
-          "y": 0.2715,
+          "y": 0.2121,
           "uniqueID": "id-6738",
           "ioValues": [
             {
@@ -19175,7 +19175,7 @@
         {
           "atomType": "Molecule",
           "x": 0.7455,
-          "y": 0.2238,
+          "y": 0.1927,
           "uniqueID": "id-6769",
           "name": "Print Files",
           "ioValues": [
