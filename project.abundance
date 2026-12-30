@@ -8,8 +8,8 @@
   "allAtoms": [
     {
       "atomType": "Molecule",
-      "x": 0.3618,
-      "y": 0.4042,
+      "x": 0.2705,
+      "y": 0.3363,
       "uniqueID": "id-119",
       "name": "Waveshare Touch Display",
       "ioValues": [
@@ -12550,8 +12550,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.3598,
-      "y": 0.5853,
+      "x": 0.2903,
+      "y": 0.7082,
       "uniqueID": "id-4113",
       "name": "Case",
       "ioValues": [
