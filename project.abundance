@@ -20129,6 +20129,97 @@
           "ioValue": "__GEOMETRY_INPUT__"
         }
       ]
+    },
+    {
+      "atomType": "Molecule",
+      "x": 0.5,
+      "y": 0.9,
+      "uniqueID": "id-6754",
+      "name": "Fabrication",
+      "topLevel": false,
+      "allAtoms": [
+        {
+          "atomType": "FinishedDesign",
+          "x": 0.08,
+          "y": 0.5,
+          "uniqueID": "id-6756",
+          "name": "Finished Design"
+        },
+        {
+          "atomType": "PickParts",
+          "x": 0.27,
+          "y": 0.2,
+          "uniqueID": "id-6759",
+          "name": "Pick PETG",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "madeBy": "Print",
+          "material": "PETG"
+        },
+        {
+          "atomType": "Export",
+          "x": 0.45,
+          "y": 0.2,
+          "uniqueID": "id-6762",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "File Type",
+              "ioValue": "STEP",
+              "currentEquation": "STEP"
+            },
+            {
+              "name": "Resolution (dpi)",
+              "ioValue": 96
+            },
+            {
+              "name": "STL Tolerance",
+              "ioValue": 0.05
+            },
+            {
+              "name": "Part Name",
+              "ioValue": "PETG parts",
+              "currentEquation": "PETG parts"
+            }
+          ],
+          "type": null,
+          "resolution": 96,
+          "importIndex": 0,
+          "partName": "PETG parts"
+        }
+      ],
+      "allConnectors": [
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-6756",
+          "ap2ID": "id-6759"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-6759",
+          "ap2ID": "id-6762"
+        }
+      ],
+      "fileTypeVersion": 1.1,
+      "isFabrication": true,
+      "chains": [
+        {
+          "madeBy": "Print",
+          "material": "PETG",
+          "atoms": [
+            "id-6759",
+            "id-6762"
+          ],
+          "made": "[[{\"atomType\":\"PickParts\",\"uniqueID\":\"id-6759\",\"name\":\"Pick PETG\",\"ioValues\":[{\"name\":\"geometry\",\"ioValue\":\"__GEOMETRY_INPUT__\"}],\"madeBy\":\"Print\",\"material\":\"PETG\"},[\"id-6762\"],[\"id-6756\"]],[{\"atomType\":\"Export\",\"uniqueID\":\"id-6762\",\"ioValues\":[{\"name\":\"geometry\",\"ioValue\":\"__GEOMETRY_INPUT__\"},{\"name\":\"File Type\",\"ioValue\":\"STEP\",\"currentEquation\":\"STEP\"},{\"name\":\"Resolution (dpi)\",\"ioValue\":96},{\"name\":\"STL Tolerance\",\"ioValue\":0.05},{\"name\":\"Part Name\",\"ioValue\":\"PETG parts\",\"currentEquation\":\"PETG parts\"}],\"type\":null,\"resolution\":96,\"importIndex\":0,\"partName\":\"PETG parts\"},[],[\"id-6759\"]]]"
+        }
+      ]
     }
   ],
   "allConnectors": [
